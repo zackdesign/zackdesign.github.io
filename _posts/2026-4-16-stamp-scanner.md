@@ -9,6 +9,7 @@ date: 2026-04-16
 last_modified_at: 2026-11-16
 categories: [open-source, ai]
 tags: [swift, python, ios, mac, sam, vlm, philately, local-ai, open-source]
+repo: isaacrowntree/stamp-scanner
 ---
 
 Zack Design's **[stamp-scanner](https://github.com/isaacrowntree/stamp-scanner)** is a two-device workflow for cataloguing stamp collections. The iPhone is a close-up scanner that fires only when the frame is **still and sharp**. The Mac uses **SAM 3**, Meta's Segment Anything Model, to cut every stamp off a page. It removes duplicates, straightens and white-balances each crop, has a **local vision-language model** identify it, and **matches it to its Stanley Gibbons catalogue number**. Everything lands in **one SQLite file** that the Mac app watches, and no image leaves the Mac. **MIT licensed.**

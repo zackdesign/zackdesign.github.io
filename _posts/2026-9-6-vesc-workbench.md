@@ -9,6 +9,7 @@ date: 2026-09-06
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [lispbm, lisp, python, micropython, qml, makefile, vesc, embedded, firmware, reverse-engineering, ui-design, electric-skateboard]
+repo: isaacrowntree/vesc-workbench
 ---
 
 Zack Design's **[vesc-workbench](https://github.com/isaacrowntree/vesc-workbench)** reads, writes and verifies the settings of a **VESC** motor controller (an open-source electronic speed controller, ESC, used in electric skateboards and bikes) sealed inside a skateboard deck, from a laptop, with **no USB cable**. It scripts VESC Tool, the desktop configuration program, through the phone app's **Bluetooth bridge**, so the settings live in git. It also carries **ten dashboards for the DAVEGA X display** that read firmware 7 directly, tested in the MicroPython the display runs, and a script that gets the stock display past its version check **by rewriting two bytes**. **MIT licensed.**

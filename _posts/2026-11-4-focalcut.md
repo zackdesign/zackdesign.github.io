@@ -9,6 +9,7 @@ date: 2026-11-04
 last_modified_at: 2026-11-16
 categories: [open-source, ai]
 tags: [video, video-editing, dance, recap-reel, beat-sync, premiere, davinci-resolve, opentimelineio, sam3, milkdrop, projectm, ffmpeg, claude-code, ai]
+repo: isaacrowntree/focalcut
 ---
 
 Zack Design's **[focalcut](https://github.com/isaacrowntree/focalcut)** is a tool for video editors that cuts dance and event footage by **who the camera is following**. Point it at a folder of dance footage and it finds where the camera's attention moves from one dancer or couple to the next, then exports per-subject clips and a timeline for Premiere, DaVinci Resolve, Final Cut or Avid. Point it at a curated folder from a festival and it cuts **recap reels** on the music's beats, in landscape and portrait, ready for an editor to finish. **The editor's picks always win.** **MIT licensed.**

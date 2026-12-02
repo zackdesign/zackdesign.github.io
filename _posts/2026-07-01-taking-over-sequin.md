@@ -9,6 +9,7 @@ date: 2026-07-01
 last_modified_at: 2026-11-16
 categories: [engineering]
 tags: [sequin, cdc, change-data-capture, postgres, elixir, redis, dragonfly, cloudflare-access, railway, open-source, campermate, typesense]
+repo: triptechtravel/sequin
 ---
 
 [Sequin](https://github.com/sequinstream/sequin) is an open-source change-data-capture engine for Postgres, written in Elixir. It watches a database and streams every row change onward. I run it as the pipeline between the source Postgres database and the search index for [CamperMate](https://campermate.com), the free-camping and campground app across Australia and New Zealand ([iOS](https://apps.apple.com/app/campermate-australia-nz/id465040067) and [Android](https://play.google.com/store/apps/details?id=nz.co.campermate), over a million downloads). Unpatched, every consumer in that pipeline stops at once whenever the managed Dragonfly instance behind it redeploys itself, with no deploy and no traffic change. Only a restart clears it. The cause is three lines in a state machine, which turn a two-second Redis blip into a total outage.

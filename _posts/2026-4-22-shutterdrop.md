@@ -9,6 +9,7 @@ date: 2026-04-22
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [swift, kotlin, python, ios, android, mac, photography, bonjour, open-source]
+repo: isaacrowntree/shutterdrop
 ---
 
 Zack Design's **[Shutterdrop](https://github.com/isaacrowntree/shutterdrop)** is a wireless tether that turns the phone in your pocket into a shutter for your Mac. Tap the camera preview on your iPhone or Android and the photo lands in `~/Pictures/Shutterdrop/`, as a HEIC (Apple's compressed photo format) from iOS or a JPEG from Android. It does what Capture One's tethered shooting does for a camera on a USB cable, but over wifi: **no cable, no cloud, no account**. The whole protocol is **three HTTP endpoints**; the receiver is one Python file whose only dependency outside the standard library is `zeroconf`, the library that announces it on the local network. **MIT licensed.**

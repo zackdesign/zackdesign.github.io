@@ -9,6 +9,7 @@ date: 2026-02-03
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [go, cli, clickup, github, ai-agents, cobra, open-source]
+repo: isaacrowntree/clickup-cli
 ---
 
 **[`clickup-cli`](https://github.com/isaacrowntree/clickup-cli)** is a command-line tool, written in Go, for ClickUp, the project-management web app Triptech tracks its work in. It reads the **ClickUp task ID from the name of your git branch**, so `clickup task view`, `clickup status set "review"` and `clickup link pr` need no arguments. It keeps a **local search index** that answers in half a second across 4,086 tasks, because ClickUp's own search parameter is silently ignored. Every list and view command emits JSON, so AI coding agents can drive ClickUp without a browser. Isaac Rowntree wrote it during his engineering work at [Triptech Travel](https://github.com/triptechtravel), and it now lives on [his own GitHub](https://github.com/isaacrowntree), where he maintains it. **MIT licensed.**

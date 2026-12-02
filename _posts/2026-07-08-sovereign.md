@@ -9,6 +9,7 @@ date: 2026-07-08
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [ibkr, trading, typescript, portfolio, quant, risk, backtesting, interactive-brokers, open-source, claude-code, bezant]
+repo: isaacrowntree/sovereign-ibkr-fund
 ---
 
 Zack Design's **[Sovereign](https://github.com/isaacrowntree/sovereign-ibkr-fund)** is an open-source portfolio manager for Interactive Brokers (IBKR) accounts, built on [bezant](https://github.com/isaacrowntree/bezant). It is nine TypeScript programs, each with one job. Together they hold a target mix of holdings, notice when the real mix has drifted, work out the smallest trades that bring it back, and place them through bezant. **The same inputs always produce the same trades**, and tests pin down the ways that can go wrong. **Dual-licensed Apache-2.0 or MIT.**

@@ -11,6 +11,7 @@ categories: [open-source]
 tags: [typescript, bikes, mtb, suspension, testing, open-source]
 redirect_from:
   - /bike-shock-planner/
+repo: isaacrowntree/bike-part-planner
 ---
 
 Zack Design's **[bike-part-planner](https://github.com/isaacrowntree/bike-part-planner)** is a **test-driven** engine for the question every mountain biker searches before spending money: will this part actually fit my bike? Every compatibility fact is code rather than a chart, and the answer is a **list of reasons** rather than a yes or no. Its **27 `check*` functions** cover shocks, forks, drivetrains, brakes, wheels, contact points and ebike motors and batteries, with **no runtime dependencies**. A spring-rate model accounts for where an ebike's extra weight sits. **MIT licensed.**

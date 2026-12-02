@@ -9,6 +9,7 @@ date: 2018-04-01
 last_modified_at: 2026-11-16
 categories: [engineering]
 tags: [arduino, hardware, led, fastled, electric-skateboard, hobby-project]
+repo: isaacrowntree/boosted-board-led-lights
 ---
 
 An electric skateboard at dusk is fast, silent and invisible, and the rider behind you has no way to know you are slowing down. This build puts an Arduino Uno (a small hobbyist microcontroller board), an accelerometer that senses motion on three axes, and a metre of individually addressable colour LEDs under a [Boosted board](https://en.wikipedia.org/wiki/Boosted_(company)): a **sweeping light pattern** for visibility, and a **red brake light** that comes on when the board measures itself slowing down, rather than when a switch is pressed. Source is on [GitHub](https://github.com/isaacrowntree/boosted-board-led-lights). **MIT licensed.**

@@ -9,6 +9,7 @@ date: 2026-02-08
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [video, ffmpeg, python, deflicker, rolling-shutter, led-flicker, open-source]
+repo: isaacrowntree/deflicker-runner
 ---
 
 Zack Design's **[deflicker-runner](https://github.com/isaacrowntree/deflicker-runner)** is a Python pipeline that removes the flicker a camera records under overhead LED panels. A rolling-shutter camera, which reads its sensor one row at a time, catches the LEDs switching on and off as a pulse in brightness: only about 2%, but at about 20 beats per second, which the eye sees clearly. The naive fix needs the whole 4K clip decoded, about **18 GB** of memory. This tool streams instead: it keeps **five small greyscale frames** in a queue and runs on a full-length clip in **a few hundred megabytes**. **MIT licensed.**

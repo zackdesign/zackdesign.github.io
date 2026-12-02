@@ -9,6 +9,7 @@ date: 2026-02-15
 last_modified_at: 2026-11-16
 categories: [open-source, ai]
 tags: [claude-code, plugins, social-media, email, ebay, bun, typescript, openapi, open-source]
+repo: isaacrowntree/claude-social-skills
 ---
 
 Zack Design's **[`claude-social-skills`](https://github.com/isaacrowntree/claude-social-skills)** is one command, `social`, that talks to X, Bluesky, Mastodon, Reddit, Facebook, Instagram, Threads, YouTube, eBay and your mail, with **one Claude Code skill per platform**. It runs directly on [Bun](https://bun.sh) with no build step. Where a platform publishes a machine-readable description of its API, the tool is **generated from it and pinned**, so the day the API changes is the day the build fails. **MIT licensed.**

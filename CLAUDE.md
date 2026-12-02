@@ -6,7 +6,7 @@ Jekyll 4 site, built and deployed by `.github/workflows` on push to `master` (Gi
 
 `_posts/2026-3-20-ledger.md` is the reference. Every post follows it:
 
-1. **Front matter:** `title` ("Name: what it is" for projects), `description` (SEO), `excerpt` (card text, matches the opening), `image` + `image_alt`, `date`, `last_modified_at` (bump on any substantive edit), `categories`, `tags`.
+1. **Front matter:** `title` ("Name: what it is" for projects), `description` (SEO), `excerpt` (card text, matches the opening), `image` + `image_alt`, `date`, `last_modified_at` (bump on any substantive edit), `categories`, `tags`. Project posts with a public repo add `repo: owner/name`, plus `npm: package` if it's on npm. The hero then shows a badge with live stars, npm installs and the latest release, fetched in the browser by `js/repo-stats.js` (GitHub API, shields.io when GitHub rate-limits). No build-time fetch, no scheduled rebuild.
 2. **Opening paragraph** (~60–110 words). Project posts start "Zack Design's **[Name](url)** is …" in plain words, a few key phrases in bold, and end with the licence ("**MIT licensed.**"). Projects owned by Triptech say so; never claim them for Zack Design. Essays keep a narrative hook. Detail goes in the body, not the opening.
 3. **Button row** straight after it (`<div class="hero-cta-row" …>` with `btn-primary` then `btn-outline-primary`): the most useful action first (the live product, else "Source on GitHub"), then docs or a demo. Only real URLs. Essays with nothing to link skip it.
 4. **"This post covers:"** a short list of the sections, in order.

@@ -9,6 +9,8 @@ date: 2024-01-11
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [cloudflare-workers, rollbar, typescript, observability, edge, open-source]
+repo: triptechtravel/cloudflare-worker-rollbar
+npm: "@triptech/cloudflare-worker-rollbar"
 ---
 
 Triptech Travel's **[`@triptech/cloudflare-worker-rollbar`](https://github.com/triptechtravel/cloudflare-worker-rollbar)** is a client for Rollbar, the error-tracking service, built for Cloudflare Workers: small JavaScript programs that run in Cloudflare's data centres. It has **zero runtime dependencies** and needs only `fetch`. It builds to an 11 kB `dist/index.js`. A wrapper around the request handler sends each report **after the response has gone**, so reporting never slows a request. Isaac Rowntree wrote and released it as part of his engineering work at [Triptech Travel](https://github.com/triptechtravel); it is cross-posted here on the Zack Design blog. **MIT licensed.**

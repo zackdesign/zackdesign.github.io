@@ -9,6 +9,8 @@ date: 2026-10-19
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [cloudflare, durable-objects, passkeys, webauthn, authentication, typescript, security, open-source, claude-code]
+repo: isaacrowntree/durable-auth
+npm: "durable-auth"
 ---
 
 Zack Design's **[durable-auth](https://github.com/isaacrowntree/durable-auth)** is passkey sign-in for apps built on Cloudflare Workers. Accounts, passkeys, sessions and one-time recovery codes all live in a single Durable Object's SQLite. There is **no auth service, no user database and nothing to set up in a dashboard**. Anyone can create an account with Face ID, a fingerprint or a security key. Nobody types a password, and nobody types a username to sign in. An optional recovery email gets them back in after losing every device. It's the sign-in behind [Rampset](/rampset/), and it pairs with [durable-sync](/durable-sync/). **MIT licensed**, on npm.

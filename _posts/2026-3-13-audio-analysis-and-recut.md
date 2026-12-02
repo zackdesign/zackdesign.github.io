@@ -9,6 +9,7 @@ date: 2026-03-13
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [audio, dsp, python, ffmpeg, cross-correlation, open-source]
+repo: isaacrowntree/audio-analysis-and-recut
 ---
 
 Zack Design's **[audio-analysis-and-recut](https://github.com/isaacrowntree/audio-analysis-and-recut)** is a **single Python script**, plus FFmpeg, that rebuilds a band's live arrangement from the song's studio recording. Given a 1 minute 56 second phone recording of a band playing "Ya Te Olvide" live, it works out which five sections of the 4 minute 40 second studio original they played, and in what order. Then it cuts those sections out of the studio track, so you get **the live arrangement at studio quality**. The matching uses the fast Fourier transform and **no learned components**.

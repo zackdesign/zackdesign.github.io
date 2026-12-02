@@ -9,6 +9,7 @@ date: 2026-08-21
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [cloudflare, workers, d1, monitoring, typescript, ai-agents, security, open-source]
+repo: triptechtravel/clawdwatch
 ---
 
 Triptech's **[clawdwatch](https://github.com/triptechtravel/clawdwatch)** is an uptime monitor that requests your endpoints on a schedule, and it runs entirely inside a **single Cloudflare Worker** (a small program on Cloudflare's servers). A timer runs the checks, a state machine with no hidden inputs decides when something is **genuinely broken** and **keeps reminding you while it stays broken**, and the result goes to Slack, a signed webhook, a direct call to another Worker, or **an AI agent**. Checks are editable in a dashboard, yet **no secret value ever lands in its database**, and every alert's exact wording is kept in a sent log. It is a [Triptech Travel](https://github.com/triptechtravel) open-source project, authored and released by Isaac Rowntree in his Triptech engineering capacity and cross-posted here on the Zack Design blog, alongside [clickup-cli](/clickup-cli/) and [slackbuzz-cli](/slackbuzz-cli/). **MIT licensed.**

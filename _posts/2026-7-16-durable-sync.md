@@ -9,6 +9,8 @@ date: 2026-07-16
 last_modified_at: 2026-10-19
 categories: [open-source]
 tags: [cloudflare, durable-objects, typescript, offline-first, local-first, sync, pwa, event-sourcing, open-source, claude-code]
+repo: isaacrowntree/durable-sync
+npm: "durable-sync"
 ---
 
 Zack Design's **[durable-sync](https://github.com/isaacrowntree/durable-sync)** is offline-first sync for apps built entirely on Cloudflare. The server is an append-only op log inside a Durable Object's SQLite, which you call over typed RPC. The client is a durable outbox on the device that keeps every write until the server has demonstrably stored it. It's 26,969 bytes of JavaScript, with no runtime dependencies, and **no Postgres, no long-running container and no WebSocket**. It runs in production behind [Rampset](/rampset/), an offline-first barbell app used in gyms with no reception. **MIT licensed**, on npm.

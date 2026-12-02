@@ -9,6 +9,7 @@ date: 2017-11-01
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [elixir, functional-programming, docker, coding-dojo, open-source, teaching]
+repo: isaacrowntree/elixir-dojo
 ---
 
 A half-day Elixir workshop loses its first forty minutes to "does everyone have Erlang installed?". Elixir is a language that runs on the Erlang virtual machine (the BEAM), so a working setup means installing Erlang, then Elixir, then `mix` (Elixir's build and test tool), at versions that agree with each other and with whatever is already on the laptop. Across a room of Macs, Windows laptops and Ubuntu virtual machines, that is forty minutes of fighting package managers before anyone writes a line of Elixir. [elixir-dojo](https://github.com/isaacrowntree/elixir-dojo) removes that step: it wraps Eric Meadows-Jönsson's [Elixir workshop](https://github.com/ericmj/workshop) in a Docker image, a packaged Linux environment that runs the same way on any machine, so the only thing a participant installs is Docker.

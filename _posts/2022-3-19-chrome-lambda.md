@@ -9,6 +9,7 @@ date: 2022-03-19
 last_modified_at: 2026-11-16
 categories: [engineering]
 tags: [aws, lambda, chrome, docker, serverless, chrome-launcher]
+repo: isaacrowntree/chrome-lambda
 ---
 
 Running Chrome with no screen ("headless") on AWS Lambda, Amazon's service for running a function on demand with no server to manage, is a solved problem. Running Chrome with a screen ("headful"), with real pixels being drawn, is not. Chrome refuses to start without a display to draw on, and a Lambda function does not have one. **[chrome-lambda](https://github.com/isaacrowntree/chrome-lambda)** is a reference container image that gives it a fake one.

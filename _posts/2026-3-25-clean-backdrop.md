@@ -9,6 +9,7 @@ date: 2026-03-25
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [python, photography, cuda, birefnet, image-processing, open-source]
+repo: isaacrowntree/clean-backdrop
 ---
 
 Zack Design's **[`clean-backdrop`](https://github.com/isaacrowntree/clean-backdrop)** is a free tool for photographers that removes cast shadows, scuffs and paper texture from studio portrait backdrops **without touching the subject**. It finds the subject with [BiRefNet-Portrait](https://github.com/ZhengPeng7/BiRefNet), a neural network that separates a person from the background, then cleans the backdrop with **two Gaussian blurs and a distance map**, running on the GPU. There's no inpainting AI in it, because inpainting smudges a backdrop. It is a free alternative to Retouch4me Clean Backdrop. **MIT licensed.**

@@ -9,6 +9,7 @@ date: 2026-03-14
 last_modified_at: 2026-11-16
 categories: [ai, guides]
 tags: [llm, llama-cpp, ollama, mlx, qwen, gemma, local-ai, coding-assistant, guides]
+repo: isaacrowntree/local-llm-coding-guide
 ---
 
 Zack Design's **[local-llm-coding-guide](https://github.com/isaacrowntree/local-llm-coding-guide)** is a guide to running the open-weight Qwen and Gemma models as a coding assistant on your own hardware: an RTX 4070 Ti graphics card with 12 GB of memory, and an M3 Pro MacBook with 36 GB. It is built around a **benchmark script** and a **Claude Code harness** that scores a model on whether it finishes a coding task. A single speed figure misleads: the 12 GB pick writes 113 tokens per second at an empty conversation and 27 with 16,000 tokens loaded. So it gives **rules rather than model names**, with every number regenerated on your own machine.

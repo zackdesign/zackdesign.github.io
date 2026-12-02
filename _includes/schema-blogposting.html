@@ -44,6 +44,12 @@
   "timeRequired": "PT{{ minutes }}M",
   "articleSection": {{ category | capitalize | jsonify }},
   "keywords": {{ page.tags | default: page.keywords | join: ", " | jsonify }},
-  "inLanguage": "{{ site.lang | default: 'en_US' }}"
+  "inLanguage": "{{ site.lang | default: 'en_US' }}"{% if page.repo %},
+  "about": {
+    "@type": "SoftwareSourceCode",
+    "name": {{ page.repo | split: "/" | last | jsonify }},
+    "codeRepository": "https://github.com/{{ page.repo }}"{% if page.npm %},
+    "sameAs": "https://www.npmjs.com/package/{{ page.npm }}"{% endif %}
+  }{% endif %}
 }
 </script>

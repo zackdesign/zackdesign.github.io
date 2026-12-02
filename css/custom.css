@@ -1455,6 +1455,70 @@ a:hover { color: var(--accent-hover); }
   flex-wrap: wrap;
 }
 
+/* Repo badge (project posts): one pill, segments split by hairlines.
+   js/repo-stats.js appends the live segments; min-height holds the line. */
+.repo-stats {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  margin-top: 1.5rem;
+  min-height: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(10, 10, 26, 0.55);
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+}
+
+.repo-stats__seg {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.85rem;
+  color: var(--pearl-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.repo-stats__seg + .repo-stats__seg {
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.repo-stats__seg:hover,
+.repo-stats__seg:focus-visible {
+  color: var(--pearl);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.repo-stats__seg--repo { color: var(--pearl); }
+.repo-stats__seg svg { flex-shrink: 0; }
+.repo-stats__short { display: none; }
+
+.repo-stats__seg--stars svg { color: #FBBF24; }
+
+.repo-stats.is-loaded .repo-stats__seg:not(.repo-stats__seg--repo) {
+  animation: repo-stats-in 300ms ease-out both;
+}
+
+@keyframes repo-stats-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .repo-stats.is-loaded .repo-stats__seg { animation: none; }
+}
+
+/* Phones: the repo segment reads "GitHub" so the badge stays on one line */
+@media (max-width: 575.98px) {
+  .repo-stats { font-size: 0.68rem; letter-spacing: 0; }
+  .repo-stats__seg { padding: 0 0.6rem; gap: 0.3rem; }
+  .repo-stats__name { display: none; }
+  .repo-stats__short { display: inline; }
+}
+
 .post-hero__meta .dot {
   width: 3px;
   height: 3px;

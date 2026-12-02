@@ -9,6 +9,7 @@ date: 2026-08-21 09:00:00 +1000
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [cloudflare, workers, ai-agents, monitoring, typescript, incident-response, security, open-source]
+repo: triptechtravel/thinkbot
 ---
 
 **[thinkbot](https://github.com/triptechtravel/thinkbot)** is a [Triptech Travel](https://github.com/triptechtravel) open-source project, authored and released by Isaac Rowntree in his Triptech engineering capacity and cross-posted here; it is the companion piece to [clawdwatch](/clawdwatch/). It is a single Cloudflare Worker (a small program that runs on Cloudflare's servers), written in TypeScript, that takes an alert, investigates it against **GitHub, Datadog, Sentry and Cloudflare's own Worker telemetry**, and reports what changed in one paragraph, or replies with the single word `NOTHING` and posts nothing. It can tell a **request stalled on I/O from slow code**, which uptime checks can't see, and it keeps a record of what it said and what it chose not to say. **MIT licensed.**

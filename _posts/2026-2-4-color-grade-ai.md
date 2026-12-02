@@ -9,6 +9,7 @@ date: 2026-02-04
 last_modified_at: 2026-11-16
 categories: [open-source, ai]
 tags: [video, color-grading, lut, davinci-resolve, premiere, claude-code, ai]
+repo: isaacrowntree/color-grade-ai
 ---
 
 Zack Design's **[color-grade-ai](https://github.com/isaacrowntree/color-grade-ai)** is a Claude Code skill for colour-correcting video. It takes one video frame, measures what is wrong with its colour, and writes a correction as a **LUT** (a look-up table: a file that says, for every input colour, what output colour to show) in the `.cube` text format that DaVinci Resolve, Adobe Premiere Pro and `ffmpeg -vf lut3d` all load. The correction is **fitted by re-measuring** each candidate, using **classical colour science and no machine learning**. On an **eleven-defect evaluation set** it removes 81% of each defect on average. It also tells log footage from display footage before touching exposure. **MIT licensed.**

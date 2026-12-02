@@ -1,0 +1,15 @@
+{%- comment -%}
+  Repo badge in a project post's hero: one segmented pill. The repo segment is
+  static; js/repo-stats.js appends stars, npm installs/month and the latest
+  release (or recent activity) from the GitHub and npm APIs in the browser.
+
+  Front matter: repo: owner/name   (required)
+                npm: package-name  (optional)
+{%- endcomment -%}
+{%- if page.repo -%}
+<div class="repo-stats reveal" style="--reveal-delay: 300ms;" data-repo="{{ page.repo | escape }}"{% if page.npm %} data-npm="{{ page.npm | escape }}"{% endif %}>
+  <a class="repo-stats__seg repo-stats__seg--repo" href="https://github.com/{{ page.repo }}" target="_blank" rel="noopener">
+    {% include icon.html name="github" %}<span class="repo-stats__name">{{ page.repo }}</span><span class="repo-stats__short">GitHub</span>
+  </a>
+</div>
+{%- endif -%}

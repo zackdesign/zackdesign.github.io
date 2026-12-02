@@ -47,6 +47,7 @@
             <span class="dot"></span>
             <span>{{ page.author | default: site.author.name }}</span>
           </div>
+          {% include repo-stats.html %}
         </div>
       </div>
     </header>
@@ -117,6 +118,7 @@
     {% include site-footer.html %}
 
     {% include footer-scripts.html %}
+    {% if page.repo %}<script src="/js/repo-stats.js?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
     {% include analytics.html %}
   </body>
 </html>

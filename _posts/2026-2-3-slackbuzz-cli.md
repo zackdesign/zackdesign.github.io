@@ -9,6 +9,7 @@ date: 2026-02-03
 last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [go, cli, slack, developer-tools, ai-agents, open-source]
+repo: isaacrowntree/slackbuzz-cli
 ---
 
 **[slackbuzz-cli](https://github.com/isaacrowntree/slackbuzz-cli)** is a command-line Slack client, written in Go, and the companion piece to [clickup-cli](/clickup-cli/). It reads your mentions, replies to threads, uploads files, sets your status and searches the workspace **from a shell**, and every list and view command can print JSON, which is what makes it usable by AI coding agents such as Claude Code. Its Slack client is **generated from Slack's own published spec**. Isaac Rowntree wrote it during his engineering work at [Triptech Travel](https://github.com/triptechtravel), and it now lives on [his own GitHub](https://github.com/isaacrowntree), where he maintains it. **MIT licensed.**

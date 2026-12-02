@@ -10,6 +10,8 @@ last_modified_at: 2026-11-16
 categories: [open-source]
 tags: [react-native, nitro, ios, android, typescript, performance, open-source]
 consulting: true
+repo: isaacrowntree/react-native-nitro-unzip
+npm: "react-native-nitro-unzip"
 ---
 
 Zack Design's **[react-native-nitro-unzip](https://github.com/isaacrowntree/react-native-nitro-unzip)** is a ZIP module for React Native apps, built on [Nitro Modules](https://nitro.margelo.com/), a framework for writing the native half of a React Native library. On a 350 MB archive of 10,000 files it extracts about **500 files per second on iOS** and **474 on Android**. Per-file progress and cancellation reach JavaScript through **JSI**, React Native's direct JavaScript-to-native interface, rather than the older message-passing bridge, which turns every event into a JSON string. **MIT licensed.**
