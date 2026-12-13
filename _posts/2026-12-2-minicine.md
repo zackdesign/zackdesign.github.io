@@ -158,6 +158,6 @@ minicine/android/build.sh install   # Android phone with USB debugging on
 
 For Play on TV, add [go2tv](https://github.com/alexballas/go2tv/releases/latest) (on the Mac, `brew install --cask go2tv`).
 
-The [website](https://isaacrowntree.com/minicine/) covers the rest, and issues are welcome on [GitHub](https://github.com/isaacrowntree/minicine/issues). Minicine sits beside the rest of my kit: [Shotseer](/shotseer/) for photos and [focalcut](/focalcut/) for cutting footage into reels.
+The [website](https://isaacrowntree.com/minicine/) covers the rest, and issues are welcome on [GitHub](https://github.com/isaacrowntree/minicine/issues). Minicine sits beside the rest of my kit: [Emba](/emba/) for photos and [focalcut](/focalcut/) for cutting footage into reels.
 
 *Header photo by [Jeremy Yap](https://unsplash.com/@jeremyyappy) on [Unsplash](https://unsplash.com).*
