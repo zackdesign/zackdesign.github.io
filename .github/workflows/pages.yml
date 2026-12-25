@@ -26,7 +26,8 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: ruby
+          # Not "ruby" (latest): eventmachine 1.2.7 doesn't compile on 4.1.
+          ruby-version: "4.0"
           bundler-cache: true
 
       - uses: actions/configure-pages@v6
