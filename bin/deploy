@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Build the site on this machine and publish it: GitHub Pages serves the
+# gh-pages branch as is. Needs libvips (brew install vips).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+# The newest installed Ruby; the system one is too old.
+ruby=$(ls -d ~/.rubies/ruby-* 2>/dev/null | sort -V | tail -1)
+[ -n "$ruby" ] && export PATH="$ruby/bin:$PATH"
+
+bundle check >/dev/null || bundle install
+# UTC, or post dates shift with the machine's timezone.
+TZ=UTC JEKYLL_ENV=production bundle exec jekyll build --trace
+cp CNAME _site/CNAME    # the custom domain
+touch _site/.nojekyll   # already built
+
+# Commit _site to gh-pages without touching the working tree.
+git fetch -q origin
+export GIT_INDEX_FILE; GIT_INDEX_FILE=$(mktemp -u)
+trap 'rm -f "$GIT_INDEX_FILE"' EXIT
+git --work-tree=_site add -A -f .
+tree=$(git write-tree)
+parent=$(git rev-parse -q --verify origin/gh-pages || true)
+commit=$(git commit-tree "$tree" ${parent:+-p "$parent"} -m "Deploy $(git rev-parse --short HEAD)")
+git push origin "$commit:refs/heads/gh-pages"

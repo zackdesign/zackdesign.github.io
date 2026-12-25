@@ -57,6 +57,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - CNAME
+  - bin
   - vendor
   - README.md
   - .git

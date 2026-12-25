@@ -1,6 +1,6 @@
 # zackdesign.biz
 
-Jekyll 4 site, built and deployed by `.github/workflows` on push to `master` (GitHub Pages via Actions, not the classic Pages builder: `jekyll_picture_tag` needs libvips). Build locally with `bundle exec jekyll build`. Sister site isaacrowntree.com lives at `~/src/isaacrowntree.github.io` and shares the palette, type and the same performance pitfalls; check it when fixing either.
+Jekyll 4 site, built on this machine and published with `bin/deploy` (it pushes `_site` to the `gh-pages` branch, which GitHub Pages serves). There is no CI: pushing `master` publishes nothing. `jekyll_picture_tag` needs libvips (`brew install vips`). Sister site isaacrowntree.com lives at `~/src/isaacrowntree.github.io` and shares the palette, type and the same performance pitfalls; check it when fixing either.
 
 ## Blog post format
 
