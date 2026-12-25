@@ -17,7 +17,7 @@ Zack Design's **[durable-sync](https://github.com/isaacrowntree/durable-sync)** 
 
 <div class="hero-cta-row" style="margin: 1.5rem 0;">
   <a href="https://isaacrowntree.com/durable-sync/" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Docs and live demo</a>
-  <a href="https://liftlog.zackdesign.biz" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">Try it in Rampset</a>
+  <a href="https://rampset.app" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">Try it in Rampset</a>
 </div>
 
 This post covers why a Durable Object is already the ordering point sync engines run Postgres to get, the four guarantees the library makes and the code behind each, how it's tested against a real Durable Object, and when you want something else.

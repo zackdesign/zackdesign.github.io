@@ -17,7 +17,7 @@ Zack Design's **[durable-auth](https://github.com/isaacrowntree/durable-auth)** 
 
 <div class="hero-cta-row" style="margin: 1.5rem 0;">
   <a href="https://github.com/isaacrowntree/durable-auth" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Source on GitHub</a>
-  <a href="https://liftlog.zackdesign.biz" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">Try it in Rampset</a>
+  <a href="https://rampset.app" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">Try it in Rampset</a>
 </div>
 
 This post covers why a Durable Object suits sign-in, the security decisions and the code behind each, how it's tested with real passkeys, the code you write to use it, and what it deliberately doesn't do.

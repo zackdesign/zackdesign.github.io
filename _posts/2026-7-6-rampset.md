@@ -6,16 +6,16 @@ excerpt: "A barbell app built for the gym floor: it works with zero reception, l
 image: /images/blog/rampset.jpg
 image_alt: A loaded barbell resting on the floor of a dark gym
 date: 2026-07-06
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-26
 categories: [open-source, product]
 tags: [nextjs, react, pwa, cloudflare, durable-objects, passkeys, webauthn, typescript, tdd, playwright, fitness, open-source, claude-code]
 repo: isaacrowntree/rampset
 ---
 
-Zack Design's **[Rampset](https://liftlog.zackdesign.biz)** is a free, open-source strength-training app for barbell lifters. You install it from the browser like an app, with no app store involved, and it behaves like one. It looks and feels native on an iPhone, its gestures do what your thumb expects, and everything works in a gym with no signal at all. It runs three styles of training on one engine, does the plate math for the plates your gym actually has, and keeps every workout on your phone first. You sign in with a passkey (Face ID or a fingerprint, no password), and your workouts sync between your devices. Bring your history with you from StrongLifts or Strong. **MIT licensed**, free to self-host.
+Zack Design's **[Rampset](https://rampset.app)** is a free, open-source strength-training app for barbell lifters. You install it from the browser like an app, with no app store involved, and it behaves like one. It looks and feels native on an iPhone, its gestures do what your thumb expects, and everything works in a gym with no signal at all. It runs three styles of training on one engine, does the plate math for the plates your gym actually has, and keeps every workout on your phone first. You sign in with a passkey (Face ID or a fingerprint, no password), and your workouts sync between your devices. Bring your history with you from StrongLifts or Strong. **MIT licensed**, free to self-host.
 
 <div class="hero-cta-row" style="margin: 1.5rem 0;">
-  <a href="https://liftlog.zackdesign.biz" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Start using Rampset</a>
+  <a href="https://rampset.app" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Start using Rampset</a>
   <a href="https://github.com/isaacrowntree/rampset" target="_blank" rel="noopener" class="btn btn-outline-primary btn-lg">Source on GitHub</a>
 </div>
 
