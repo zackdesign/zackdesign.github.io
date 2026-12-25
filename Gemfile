@@ -1,6 +1,8 @@
 source 'https://rubygems.org'
 
 gem 'jekyll', '~> 4.4'
+# main: 1.2.7 doesn't compile on Ruby 4.1 (eventmachine#1032); drop this line once a release does
+gem 'eventmachine', github: 'eventmachine/eventmachine'
 
 group :jekyll_plugins do
   gem 'jekyll-seo-tag'
