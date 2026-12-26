@@ -1,0 +1,30 @@
+name: Dependabot auto-merge
+
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    if: github.actor == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      # Build the site with the PR's Gemfile.lock so a broken bump never merges
+      - uses: actions/checkout@v7
+      - name: Install libvips
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends libvips-tools
+      - uses: ruby/setup-ruby@v1
+        with:
+          # Not "ruby" (latest) yet: eventmachine 1.2.7 doesn't compile on 4.1,
+          # and 4.1.0's Bundler crashes installing it from git.
+          ruby-version: "4.0"
+          bundler-cache: true
+      - run: bundle exec jekyll build
+
+      - name: Merge the PR
+        run: gh pr merge --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
