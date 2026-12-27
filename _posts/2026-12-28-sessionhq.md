@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "SessionHQ: class bookings and check-in, set up in an afternoon"
-description: "SessionHQ runs a class-based studio: students book and pay from their phone and check themselves in on your iPad, and passes count themselves. Bookings, passes, payments and reports for one flat price, with Claude and ChatGPT able to answer questions about your studio. Built on Next.js, Postgres and Cloudflare Workers."
+description: "Students book, pay and check themselves in, and passes count themselves. One flat price for your studio, and Claude or ChatGPT can answer questions about it."
 excerpt: "Students book and pay from their phone, then check themselves in on your iPad. Passes count themselves, the money goes straight to you, and you can ask Claude how the month went. One flat price for the whole studio, set up in an afternoon."
 image: /images/blog/sessionhq.jpg
 image_alt: Couples dancing at an evening social, seen from above
@@ -52,7 +52,7 @@ Class packs, drop-ins, memberships that renew themselves, workshops and event ti
 
 See who's booked, who's in and who still owes, live, from wherever you're standing. Every report starts with a question you'd ask: what did we take, which classes fill, who came back, who's drifting away.
 
-- **Texts as well as emails.** Students can join and sign in with just a mobile number, and get their receipts and reminders by text. (Australian mobiles only, once you subscribe: 200 a month are included, then 12c each.)
+- **Texts as well as emails.** In Australia, students can join and sign in with just a mobile number, and get receipts and reminders by text. Once you subscribe, 200 a month are included, then 12c each.
 - **A nudge at the right time.** Switch on a weekly reminder for students who've opted in, have classes left and have nothing booked.
 - **Your list, in step.** Members who opt in flow to Brevo or Mailchimp by themselves.
 - **Your website, always current.** Paste in a widget and your live timetable and prices appear on WordPress, Squarespace, Wix or anything else.
@@ -74,13 +74,16 @@ It's a real [MCP](https://modelcontextprotocol.io) server with its own sign-in, 
 - **It never sees contact or health details.** No emails, phone numbers, birthdays or medical notes. It does see students' names, passes and visits, or it couldn't answer.
 - **You can pull the plug.** Each connection has its own key that opens this one door. Press Disconnect and it stops working.
 
-## Built properly, because it holds people's money
+## Built properly, because your studio runs on it
 
 This is the part you won't see, and the reason to trust it.
 
-**Every studio is walled off by the database itself.** Your studio's identity travels inside the signed token that comes with every request, and Postgres checks it on every query a signed-in person makes. The few server jobs that need wider access name the studio every time, and are tested against another studio's records.
+**Every studio is walled off by the database itself.** Your studio's identity travels inside the signed token that comes with every request, and Postgres checks it on every query a signed-in person makes. Server code that needs wider access checks the studio every time, and is tested against another studio's records.
 
-![Three panels. At sign-in, Supabase Auth mints the user's token and calls a database function while doing so. That function looks the user up in the staff table and then the members table, and copies the studio's id and the user's role into the token. On every later query, the row-level security policy reads the studio id straight out of the token, so only that studio's rows come back.](/images/blog/sessionhq-tenant-token.svg)
+<picture>
+  <source media="(max-width: 640px)" srcset="/images/blog/sessionhq-tenant-token-tall.svg">
+  <img src="/images/blog/sessionhq-tenant-token.svg" alt="Three panels. At sign-in, Supabase Auth mints the user's token and calls a database function while doing so. That function looks the user up in the staff table and then the members table, and copies the studio's id and the user's role into the token. On every later query, the row-level security policy reads the studio id straight out of the token, so only that studio's rows come back." loading="lazy">
+</picture>
 
 **One answer to every question.** What counts as a visit, as revenue, as a lapsed pass: each is defined once, in the database. The reports, the weekly email and Claude all work from the same rules.
 

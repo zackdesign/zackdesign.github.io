@@ -32,6 +32,7 @@ social:
 # Locale settings
 lang: en_US
 locale: en_US
+timezone: Australia/Sydney
 
 # Defaults for posts
 defaults:

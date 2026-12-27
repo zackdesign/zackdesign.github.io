@@ -34,7 +34,7 @@
   <text class="h" x="600" y="60" text-anchor="middle">2. The hook fills the token</text>
   <text class="s" x="600" y="88" text-anchor="middle">looks the user up, copies two fields</text>
   <rect class="db" x="450" y="130" width="300" height="60" rx="10"/>
-  <text class="lbl" x="600" y="167" text-anchor="middle">staff table, then members table</text>
+  <text class="lbl" x="600" y="167" text-anchor="middle">staff, then members</text>
   <path class="arrow" d="M600 190 V240" marker-end="url(#head)"/>
   <rect class="tok" x="450" y="245" width="300" height="100" rx="10"/>
   <text class="lbl" x="600" y="280" text-anchor="middle">Token</text>
@@ -52,6 +52,6 @@
   <text class="lbl" x="1000" y="280" text-anchor="middle">Row-level security policy</text>
   <text class="code" x="1000" y="308" text-anchor="middle">checks every row</text>
   <text class="s" x="1000" y="332" text-anchor="middle">reads tenant_id out of the token</text>
-  <text class="good" x="1000" y="400" text-anchor="middle">→ only that studio's rows come back</text>
+  <text class="good" x="1000" y="400" text-anchor="middle">only that studio's rows come back</text>
   <text class="s" x="1000" y="426" text-anchor="middle">for every signed-in person</text>
 </svg>

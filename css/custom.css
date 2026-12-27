@@ -1357,6 +1357,7 @@ a:hover { color: var(--accent-hover); }
   list-style: none;
   padding: 0;
   display: flex;
+  flex-wrap: wrap;
   gap: 1.25rem;
   font-family: var(--font-mono);
   font-size: 0.75rem;
