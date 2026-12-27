@@ -5,7 +5,7 @@ description: "SessionHQ runs a class-based studio: students book and pay from th
 excerpt: "Students book and pay from their phone, then check themselves in on your iPad. Passes count themselves, the money goes straight to you, and you can ask Claude how the month went. One flat price for the whole studio, set up in an afternoon."
 image: /images/blog/sessionhq.jpg
 image_alt: Couples dancing at an evening social, seen from above
-date: 2026-12-28
+date: 2026-12-28 00:00:00 +1100
 last_modified_at: 2026-12-28
 categories: [product]
 redirect_from:
