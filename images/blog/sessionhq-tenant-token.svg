@@ -27,7 +27,7 @@
   <path class="arrow" d="M200 200 V250" marker-end="url(#head)"/>
   <rect class="db" x="50" y="255" width="300" height="90" rx="10"/>
   <text class="lbl" x="200" y="290" text-anchor="middle">calls a database function</text>
-  <text class="code" x="200" y="322" text-anchor="middle">custom_access_token_hook</text>
+  <text class="code" x="200" y="322" text-anchor="middle">at every sign-in</text>
   <text class="s" x="200" y="400" text-anchor="middle">only the auth service may call it;</text>
   <text class="s" x="200" y="426" text-anchor="middle">no client can</text>
 
@@ -50,8 +50,8 @@
   <path class="arrow" d="M1000 190 V240" marker-end="url(#head)"/>
   <rect class="db" x="850" y="245" width="300" height="100" rx="10"/>
   <text class="lbl" x="1000" y="280" text-anchor="middle">Row-level security policy</text>
-  <text class="code" x="1000" y="308" text-anchor="middle">auth_tenant_id()</text>
+  <text class="code" x="1000" y="308" text-anchor="middle">checks every row</text>
   <text class="s" x="1000" y="332" text-anchor="middle">reads tenant_id out of the token</text>
   <text class="good" x="1000" y="400" text-anchor="middle">→ only that studio's rows come back</text>
-  <text class="s" x="1000" y="426" text-anchor="middle">application code never picks the studio</text>
+  <text class="s" x="1000" y="426" text-anchor="middle">for every signed-in person</text>
 </svg>

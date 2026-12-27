@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "SessionHQ: class bookings and check-in, set up in an afternoon"
-description: "SessionHQ runs a class-based studio: students book and pay from their phone and check themselves in on your iPad, and passes count themselves. Bookings, passes, payments, texts and reports for one flat price, with Claude and ChatGPT able to answer questions about your studio. Built on Next.js, Postgres and Cloudflare Workers."
+description: "SessionHQ runs a class-based studio: students book and pay from their phone and check themselves in on your iPad, and passes count themselves. Bookings, passes, payments and reports for one flat price, with Claude and ChatGPT able to answer questions about your studio. Built on Next.js, Postgres and Cloudflare Workers."
 excerpt: "Students book and pay from their phone, then check themselves in on your iPad. Passes count themselves, the money goes straight to you, and you can ask Claude how the month went. One flat price for the whole studio, set up in an afternoon."
-image: /images/blog/sessionhq-launch.jpg
-image_alt: Studio operator checking members in with the SessionHQ platform
+image: /images/blog/sessionhq.jpg
+image_alt: Couples dancing at an evening social, seen from above
 date: 2026-12-28
 last_modified_at: 2026-12-28
 categories: [product]
@@ -13,7 +13,7 @@ redirect_from:
 tags: [sessionhq, saas, bookings, check-in, dance-studio, gym, nextjs, react, supabase, postgres, cloudflare, stripe, square, mcp, claude, chatgpt]
 ---
 
-**[SessionHQ](https://sessionhq.org)** runs your studio so you can teach. Students book and pay from their phone, then **check themselves in on your iPad**. Each check-in takes the class off their pass, and the night's money is added up before you lock the door.
+Zack Design's **[SessionHQ](https://sessionhq.org)** runs your studio so you can teach. Students book and pay from their phone, then **check themselves in on your iPad**. Each check-in takes the class off their pass, and the night's money is added up before you lock the door.
 
 It's for anyone who runs classes: dance, yoga and pilates, martial arts, fitness, music, pottery. **One flat price, no per-member fees, and you can set it up this afternoon.**
 
@@ -46,21 +46,21 @@ Share one link. Students see your timetable, book a class, buy a pass and check 
 |---|---|
 | ![A student's home screen in SessionHQ: a 10-class pack with five classes left, a refer-a-friend code, a button to choose a class, and an upcoming workshop](/images/blog/sessionhq/member-home.jpg) | ![The Passes screen: the active 10-class pack, a refer-a-friend code, and a drop-in and a monthly unlimited pass to buy](/images/blog/sessionhq/member-passes.jpg) |
 
-Class packs, drop-ins, memberships that renew themselves, workshops and event tickets all work, with discount codes and refer-a-friend codes on top. Take cash and bank transfer from day one. Connect Square or Stripe when you're ready for cards, Apple Pay, Google Pay and a card reader at the desk.
+Class packs, drop-ins, memberships that renew themselves, workshops and event tickets all work, with discount codes and refer-a-friend codes on top. Take cash and bank transfer from day one. Connect Square or Stripe (Stripe only in New Zealand) when you're ready for cards, Apple Pay, Google Pay and a card reader at the desk.
 
 ## Your whole night, on your phone
 
 See who's booked, who's in and who still owes, live, from wherever you're standing. Every report starts with a question you'd ask: what did we take, which classes fill, who came back, who's drifting away.
 
-- **Texts as well as emails.** Students can join and sign in with just a mobile number, and get their receipts and reminders by text. (Texts go to Australian mobiles.)
-- **A nudge at the right time.** Switch on a weekly reminder for students who have classes left and nothing booked.
-- **Your list, in step.** Members who opt in flow to Brevo or Mailchimp by themselves.
+- **Texts as well as emails.** Students can join and sign in with just a mobile number, and get their receipts and reminders by text. (Australian mobiles only, once you subscribe: 200 a month are included, then 12c each.)
+- **A nudge at the right time.** Switch on a weekly reminder for students who've opted in, have classes left and have nothing booked.
+- **Your list, in step.** Members who opt in flow to Mailchimp by themselves.
 - **Your website, always current.** Paste in a widget and your live timetable and prices appear on WordPress, Squarespace, Wix or anything else.
 - **The right people see the right things.** Give your teachers and desk staff their own logins, each with only what their role needs.
 
 ## Ask Claude how the month went
 
-Paste your studio's address into **Claude or ChatGPT**, sign in once, and ask in plain words:
+Copy your connector address from Settings into **Claude** (any plan) **or ChatGPT** (Business or Enterprise), sign in once as the owner, and ask in plain words:
 
 > Who hasn't been in for a month but still has classes left?
 >
@@ -71,18 +71,18 @@ Paste your studio's address into **Claude or ChatGPT**, sign in once, and ask in
 It's a real [MCP](https://modelcontextprotocol.io) server with its own sign-in, built to be safe to say yes to:
 
 - **It can only read.** No tool in it can change, charge or send anything, so nothing a chatbot is talked into can touch your studio.
-- **It never sees contact or health details.** No emails, phone numbers, birthdays or medical notes.
+- **It never sees contact or health details.** No emails, phone numbers, birthdays or medical notes. It does see students' names, passes and visits, or it couldn't answer.
 - **You can pull the plug.** Each connection has its own key that opens this one door. Press Disconnect and it stops working.
 
 ## Built properly, because it holds people's money
 
 This is the part you won't see, and the reason to trust it.
 
-**Every studio is walled off by the database itself.** Your studio's identity travels inside the signed token that comes with every request, and Postgres checks it against every row. It isn't left to the app to remember.
+**Every studio is walled off by the database itself.** Your studio's identity travels inside the signed token that comes with every request, and Postgres checks it on every query a signed-in person makes. The few server jobs that need wider access name the studio every time, and are tested against another studio's records.
 
 ![Three panels. At sign-in, Supabase Auth mints the user's token and calls a database function while doing so. That function looks the user up in the staff table and then the members table, and copies the studio's id and the user's role into the token. On every later query, the row-level security policy reads the studio id straight out of the token, so only that studio's rows come back.](/images/blog/sessionhq-tenant-token.svg)
 
-**One answer to every question.** What counts as a visit, as revenue, as a lapsed pass: each is defined once, in the database. The reports, the weekly email and Claude all ask the same function, so they can't disagree.
+**One answer to every question.** What counts as a visit, as revenue, as a lapsed pass: each is defined once, in the database. The reports, the weekly email and Claude all work from the same rules.
 
 **A tap is a tap.** The database allows one check-in per student per class. If the Wi-Fi drops and the iPad tries again, they're still checked in once, and one class comes off their pass.
 
@@ -93,14 +93,14 @@ This is the part you won't see, and the reason to trust it.
 | | |
 |---|---|
 | **Front end** | Next.js 16, React 19 and Tailwind 4, with our own design system |
-| **Data** | Postgres on Supabase, in Sydney, encrypted and backed up daily |
+| **Data** | Postgres on Supabase in Sydney, encrypted, with daily backups held in North America |
 | **Hosting** | Cloudflare Workers, close to wherever your students are |
 | **Payments** | Square and Stripe. Card numbers never touch our servers |
-| **Tests** | Every route is tried as every role, and with another studio's records, to prove that nothing leaks |
+| **Tests** | Every route is tried as every role, and with another studio's records, to check that nothing leaks |
 
 ## Six countries, each at home
 
-SessionHQ is open to studios in **Australia, New Zealand, Canada, the United States, the United Kingdom and Ireland**. Each has its own currency, bank details, phone numbers, privacy rules and flat price. A studio in Dublin sees euro and a studio in Austin sees dollars, from the first screen to the last receipt.
+SessionHQ is open to studios in **Australia, New Zealand, Canada (except Quebec for now), the United States, the United Kingdom and Ireland**. Each has its own currency, bank details, phone numbers, privacy rules and flat price. A studio in Dublin sees euro and a studio in Austin sees dollars, from the first screen to the last receipt.
 
 ## Proven on a busy class night
 
@@ -114,3 +114,5 @@ Sign up, follow the guide, and import your students and the classes they have le
   <a href="https://sessionhq.org" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Start your free trial</a>
   <a href="mailto:info@sessionhq.org" class="btn btn-outline-primary btn-lg">Talk to us first</a>
 </div>
+
+*Header photo by [Ardian Lumi](https://unsplash.com/@ardianlumi) on [Unsplash](https://unsplash.com).*
