@@ -54,7 +54,7 @@ See who's booked, who's in and who still owes, live, from wherever you're standi
 
 - **Texts as well as emails.** Students can join and sign in with just a mobile number, and get their receipts and reminders by text. (Australian mobiles only, once you subscribe: 200 a month are included, then 12c each.)
 - **A nudge at the right time.** Switch on a weekly reminder for students who've opted in, have classes left and have nothing booked.
-- **Your list, in step.** Members who opt in flow to Mailchimp by themselves.
+- **Your list, in step.** Members who opt in flow to Brevo or Mailchimp by themselves.
 - **Your website, always current.** Paste in a widget and your live timetable and prices appear on WordPress, Squarespace, Wix or anything else.
 - **The right people see the right things.** Give your teachers and desk staff their own logins, each with only what their role needs.
 
